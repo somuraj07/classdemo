@@ -6,7 +6,7 @@ export default function Home() {
       <div className="w-full max-w-md bg-white rounded-2xl shadow-2xl overflow-hidden">
         <div className="p-8">
           <h2 className="text-3xl font-extrabold text-gray-900 text-center mb-2">
-            Welcome Back
+            hii Shraddha Team
           </h2>
           <p className="text-gray-500 text-center mb-8">
             Please enter your details to sign in.
